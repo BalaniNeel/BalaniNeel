@@ -1,5 +1,5 @@
 ## Hi there, I am Neel Balani
-I like to play tennis, code, and listen to music. I am in your IT275 class along with this class. I am also taking IT-CS 265 with Anna this quarter. I am a tutor at the Bock Learning Center for Math and Programming. Along with being a tutor at the learning center, I am also an Embedded Tutor (essentially a TA) for Anna in her IT-CS 115 courses this quarter and last quarter. I am a junior at Bothell High School and I am very excited for this class.
+I like to play tennis, code, and listen to music. I am currently a Running Start student, and am working on a couple of projects with a group of people.
 <!--
 **BalaniNeel/BalaniNeel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
