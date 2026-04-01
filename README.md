@@ -1,5 +1,5 @@
 ## Hi there, I am Neel Balani
-I like to play tennis, code, and listen to music. I am currently a Running Start student, and am working on a couple of projects with a group of people.
+I like to play tennis, code, and listen to music. I also love to sim race even though I am not the best at it. I am currently a Running Start student, and am working on a couple of projects with a group of people.
 <!--
 **BalaniNeel/BalaniNeel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
